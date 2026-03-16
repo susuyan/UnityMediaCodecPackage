@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./build.sh:*)",
+      "Bash(ndk-build:*)",
+      "Bash(export NDK_ROOT:*)",
+      "Bash(export PATH=$NDK_ROOT:$PATH:*)",
+      "Bash(export PATH=$PATH:/Users/susuyan/Library/Android/sdk/ndk/28.2.13676358:*)",
+      "Bash(/Users/susuyan/Library/Android/sdk/ndk/28.2.13676358/ndk-build:*)",
+      "Bash(export NDK=/Users/susuyan/Library/Android/sdk/ndk/28.2.13676358:*)",
+      "Bash($NDK/ndk-build:*)"
+    ]
+  }
+}

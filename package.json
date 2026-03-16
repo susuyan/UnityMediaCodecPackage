@@ -1,0 +1,22 @@
+{
+  "name": "com.unitymediacodec.android",
+  "displayName": "Unity MediaCodec Android",
+  "version": "1.0.0",
+  "unity": "6000.3",
+  "description": "高性能 Android 视频录制插件，基于 Android MediaCodec API，支持 H.264/H.265 硬编码。",
+  "keywords": [
+    "mediacodec",
+    "video",
+    "recording",
+    "android",
+    "encoding",
+    "h264",
+    "h265"
+  ],
+  "category": "Video",
+  "author": {
+    "name": "Unity MediaCodec Team"
+  },
+  "dependencies": {},
+  "samples": []
+}
