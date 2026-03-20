@@ -13,7 +13,7 @@ namespace UnityMediaCodec
         [Header("编码设置")]
         [SerializeField] private int width = 1920;
         [SerializeField] private int height = 1080;
-        [SerializeField] private int bitrate = 5000000;
+        [SerializeField] private int bitrate = 15000000;
         [SerializeField] private int fps = 30;
         [SerializeField] private int iFrameInterval = 1;
 
